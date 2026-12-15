@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BelajarPas - Kuis Gaya Belajar</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1 class="brand">BelajarPas</h1>
+
+    <!-- Layar 1: pembuka -->
+    <section id="intro" class="card">
+      <h2>Cara belajar apa yang paling cocok buat kamu?</h2>
+      <p>Jawab 8 pertanyaan singkat, lalu lihat gaya belajarmu.</p>
+      <button id="start" class="btn">Mulai kuis</button>
+    </section>
+
+    <!-- Layar 2: pertanyaan -->
+    <section id="quiz" class="card hidden">
+      <p id="count"></p>
+      <h2 id="q"></h2>
+      <div id="opts"></div>
+      <button id="next" class="btn" disabled>Lanjut</button>
+    </section>
+
+    <!-- Layar 3: form nama dan email -->
+    <section id="gate" class="card hidden">
+      <h2>Hasilmu sudah siap</h2>
+      <p>Isi nama dan email dulu untuk melihat hasilnya.</p>
+      <label for="nm">Nama</label>
+      <input id="nm" placeholder="Nama kamu">
+      <label for="em">Email</label>
+      <input id="em" type="email" placeholder="nama@email.com">
+      <p id="err" class="err"></p>
+      <button id="show" class="btn">Lihat hasil</button>
+    </section>
+
+    <!-- Layar 4: hasil -->
+    <section id="result" class="card hidden">
+      <p id="hello"></p>
+      <h2 id="rt"></h2>
+      <p id="rd"></p>
+      <h3>Tips untukmu</h3>
+      <ul id="tips"></ul>
+      <button id="again" class="btn">Ulangi kuis</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

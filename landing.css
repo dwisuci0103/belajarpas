@@ -1,0 +1,79 @@
+:root {
+  --bg: #eef1fb;
+  --card: #ffffff;
+  --ink: #1b1f3b;
+  --mute: #4f5478;
+  --line: #d5daf2;
+  --accent: #3d4dff;
+  --on-accent: #ffffff;
+  --hi: #ffd23f;
+  --band: #1b1f3b;
+  --on-band: #f2f3ff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12142b; --card: #1c1f40; --ink: #f2f3ff; --mute: #a9aed8;
+    --line: #33376b; --accent: #8c97ff; --on-accent: #12142b; --band: #1c1f40;
+  }
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  line-height: 1.55;
+}
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+header { padding: 18px 0; }
+.brand { font-size: 1.15rem; font-weight: 800; }
+
+h1 { font-size: clamp(2.2rem, 7vw, 3.6rem); line-height: 1.05; font-weight: 800; margin: 0 0 16px; }
+h2 { font-size: clamp(1.6rem, 4.5vw, 2.2rem); line-height: 1.15; font-weight: 800; margin: 0 0 14px; }
+h3 { font-size: 1.15rem; margin: 0 0 6px; }
+p { color: var(--mute); margin: 0 0 16px; max-width: 60ch; }
+.small { font-size: 0.9rem; margin-top: 12px; }
+
+.btn {
+  display: inline-block;
+  padding: 15px 26px;
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--on-accent);
+  background: var(--accent);
+  border-radius: 12px;
+  text-decoration: none;
+}
+.btn:focus-visible { outline: 3px solid var(--hi); outline-offset: 3px; }
+
+.hero { padding: 28px 20px 56px; }
+section { padding: 48px 0; }
+
+.band { background: var(--band); color: var(--on-band); }
+.grid { display: grid; gap: 16px; }
+.box { background: var(--card); color: var(--ink); border: 2px solid var(--line); border-radius: 16px; padding: 20px; }
+.box p { margin: 0; }
+
+.steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; counter-reset: s; }
+.steps li { counter-increment: s; }
+.steps li::before {
+  content: counter(s);
+  display: inline-grid;
+  place-items: center;
+  width: 34px; height: 34px;
+  border-radius: 50%;
+  background: var(--hi);
+  color: #1b1f3b;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+.steps p { margin: 0; }
+
+.end { text-align: center; }
+footer { padding: 28px 20px 40px; font-size: 0.85rem; color: var(--mute); text-align: center; }
+
+/* Layar lebar: manfaat dan langkah jadi 3 kolom */
+@media (min-width: 700px) {
+  .grid, .steps { grid-template-columns: repeat(3, 1fr); }
+}
