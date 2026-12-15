@@ -3,7 +3,7 @@
 const params = window.location.search;   // contoh: ?utm_source=instagram
 
 document.querySelectorAll("[data-cta]").forEach(function (a) {
-  a.href = "index.html" + params;
+  a.href = "kuis.html" + params;
   // Tempat pasang event Meta Pixel nanti, misalnya:
   // a.addEventListener("click", function () { fbq("track", "ViewContent"); });
 });

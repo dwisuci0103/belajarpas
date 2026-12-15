@@ -3,53 +3,59 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BelajarPas - Kuis Gaya Belajar</title>
+  <title>BelajarPas - Temukan Gaya Belajarmu dalam 2 Menit</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="landing.css">
 </head>
 <body>
+  <header><div class="wrap"><strong class="brand">BelajarPas</strong></div></header>
+
   <main>
-    <h1 class="brand">BelajarPas</h1>
+    <!-- 1. Hero: judul dan tombol utama -->
+    <div class="wrap hero">
+      <h1>Belajar lama tapi nggak nempel? Mungkin caranya yang belum pas.</h1>
+      <p>Jawab 8 pertanyaan singkat dan ketahui gaya belajarmu: visual, auditori, atau kinestetik. Kamu langsung dapat tips yang bisa dicoba malam ini juga.</p>
+      <a class="btn" href="kuis.html" data-cta>Mulai kuis gratis</a>
+      <p class="small">Gratis. Sekitar 2 menit. Tanpa login.</p>
+    </div>
 
-    <!-- Layar 1: pembuka -->
-    <section id="intro" class="card">
-      <h2>Cara belajar apa yang paling cocok buat kamu?</h2>
-      <p>Jawab 8 pertanyaan singkat, lalu lihat gaya belajarmu.</p>
-      <button id="start" class="btn">Mulai kuis</button>
+    <!-- 2. Masalah -->
+    <section class="wrap">
+      <h2>Masalahnya bukan kamu kurang rajin</h2>
+      <p>Banyak siswa dan mahasiswa belajar berjam-jam dengan cara yang dipakai teman sekelas, lalu bingung kenapa hasilnya beda. Cara belajar yang tidak cocok bikin cepat lelah, materi gampang lupa, dan nilai tidak sebanding dengan usaha.</p>
     </section>
 
-    <!-- Layar 2: pertanyaan -->
-    <section id="quiz" class="card hidden">
-      <p id="count"></p>
-      <h2 id="q"></h2>
-      <div id="opts"></div>
-      <button id="next" class="btn" disabled>Lanjut</button>
+    <!-- 3. Manfaat -->
+    <section class="band">
+      <div class="wrap">
+        <h2>Yang kamu dapat setelah kuis</h2>
+        <div class="grid">
+          <div class="box"><h3>Tahu gaya belajarmu</h3><p>Hasil jelas: visual, auditori, atau kinestetik.</p></div>
+          <div class="box"><h3>Tips yang langsung bisa dipakai</h3><p>Saran singkat yang cocok dengan gayamu.</p></div>
+          <div class="box"><h3>Belajar lebih hemat tenaga</h3><p>Pakai cara yang sesuai dirimu, jadi waktu belajar lebih efektif.</p></div>
+        </div>
+      </div>
     </section>
 
-    <!-- Layar 3: form nama dan email -->
-    <section id="gate" class="card hidden">
-      <h2>Hasilmu sudah siap</h2>
-      <p>Isi nama dan email dulu untuk melihat hasilnya.</p>
-      <label for="nm">Nama</label>
-      <input id="nm" placeholder="Nama kamu">
-      <label for="em">Email</label>
-      <input id="em" type="email" placeholder="nama@email.com">
-      <p id="err" class="err"></p>
-      <button id="show" class="btn">Lihat hasil</button>
+    <!-- 4. Cara kerja -->
+    <section class="wrap">
+      <h2>Cara kerjanya</h2>
+      <ol class="steps">
+        <li><h3>Jawab 8 pertanyaan</h3><p>Pilih jawaban yang paling menggambarkan kebiasaanmu.</p></li>
+        <li><h3>Isi nama dan email</h3><p>Biar hasilnya tersimpan atas namamu sebelum ditampilkan.</p></li>
+        <li><h3>Lihat hasil dan tips</h3><p>Langsung muncul gaya belajarmu beserta tipsnya.</p></li>
+      </ol>
     </section>
 
-    <!-- Layar 4: hasil -->
-    <section id="result" class="card hidden">
-      <p id="hello"></p>
-      <h2 id="rt"></h2>
-      <p id="rd"></p>
-      <h3>Tips untukmu</h3>
-      <ul id="tips"></ul>
-      <button id="again" class="btn">Ulangi kuis</button>
+    <!-- 5. Ajakan terakhir -->
+    <section class="wrap end">
+      <h2>Siap tahu cara belajar yang paling pas?</h2>
+      <a class="btn" href="index.html" data-cta>Mulai kuis gratis</a>
     </section>
   </main>
 
-  <script src="script.js"></script>
+  <footer>BelajarPas adalah produk fiktif untuk keperluan tes praktik.</footer>
+
+  <script src="landing.js"></script>
 </body>
 </html>
